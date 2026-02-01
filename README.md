@@ -5,7 +5,7 @@ A simple Python project demonstrating basic Python setup and execution.
 ## Files
 
 - `hello_world.py` - Main Python script that prints "Hello, World!"
-
+............................
 ## How to run
 
 1. Make sure you have Python installed on your system
